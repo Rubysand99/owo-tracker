@@ -25,10 +25,10 @@ check("không phải tin huntbot về thì None", P.parse_huntbot_animals("You f
 check("tin rỗng/None", (P.parse_huntbot_animals(""), P.parse_huntbot_animals(None)), (None, None))
 check("tin huntbot không có pet nào", P.parse_huntbot_animals("I AM BACK WITH 0 ANIMALS"), None)
 
-EVMSG = MSG + "\n<:special:1> **|** <:2026november_pumpkinpie:999>¹   :bee:⁰⁰¹"
+EVMSG = MSG + "\n<:special:1> **|** <:2026december_christmasfox:999>¹   :bee:⁰⁰¹"
 r2 = P.parse_huntbot_animals(EVMSG)
 evs = event_pets.find_in_animals(r2["animals"])
-check("nhận ra pet sự kiện trong tin huntbot", [e["key"] for e in evs], ["2026november_pumpkinpie"])
+check("nhận ra pet sự kiện trong tin huntbot", [e["key"] for e in evs], ["2026december_christmasfox"])
 check("tin huntbot thường không có pet sự kiện", event_pets.find_in_animals(r["animals"]), [])
 check("tên trùng thì cộng dồn", {a["name"]: a["count"] for a in r2["animals"]}["bee"], 685)
 print("\nTất cả pass" if not fails else f"\n{len(fails)} lỗi: {fails}")

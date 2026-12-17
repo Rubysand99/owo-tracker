@@ -30,8 +30,8 @@ got = np_.pick(["gowl", "GOWL", "dragon", "unknown", "x1", "x2"], animals)
 check("pick: bỏ trùng, giữ thông tin emoji, tối đa 3", [(e["name"], e["emoji_id"]) for e in got], [("Gowl", "1"), ("dragon", "2"), ("unknown", None)])
 txt = np_.dm_text([{"name": "gowl", "emoji_id": "1"}], lambda e: "<:gowl:1>", True)
 check("DM 1 pet", txt, "🆕 **Pet mới!**\n<:gowl:1> **gowl**\nApp sẽ gõ `owo dex gowl` để ghi nhận.")
-txt = np_.dm_text([{"name": "gowl"}, {"name": "2026november_pumpkinpie"}], lambda e: "E", False)
-check("DM nhiều pet, có pet sự kiện, không xếp lệnh", txt, "🆕 **2 pet mới!**\nE **gowl**\nE **2026november_pumpkinpie** 🍂 **PET SỰ KIỆN!**")
+txt = np_.dm_text([{"name": "gowl"}, {"name": "2026december_christmasfox"}], lambda e: "E", False)
+check("DM nhiều pet, có pet sự kiện, không xếp lệnh", txt, "🆕 **2 pet mới!**\nE **gowl**\nE **2026december_christmasfox** ❄️ **PET SỰ KIỆN!**")
 
 check("tin trong kênh kèm sẵn lệnh dex + tag", np_.channel_text([{"name": "gowl"}], lambda e: "E", "<@9>"),
       "<@9> 🆕 **Pet mới!**\nE **gowl**\nGõ `owo dex gowl` để ghi nhận.")

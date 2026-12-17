@@ -290,7 +290,7 @@ def build_groups(hub, extras=None):
     c0 = cs[0] if cs else None   # bản ghi mới nhất (hub đã sắp mới -> cũ); chỉ hiện 1 bộ đếm x/y
     ev_lines.append(("Tiến độ săn sự kiện", (f"{num(c0.get('current'))}/{num(c0.get('max'))}" if c0 else "—") if ev else NO_DATA))
     ev_lines.append(("Tin sự kiện đã ghi", num(len(_g(ev, "recent") or [])) if ev else NO_DATA))
-    out.append(_group("event", "🍂 Sự kiện", ev, ev_lines))
+    out.append(_group("event", "❄️ Sự kiện", ev, ev_lines))
 
     npets = _g(hub.get("new_pets"), "pets")
     sd = hub.get("slowdown")

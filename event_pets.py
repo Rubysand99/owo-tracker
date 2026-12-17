@@ -1,17 +1,18 @@
-"""event_pets.py — pet của sự kiện đang diễn ra (hiện: sự kiện tháng 11/2026). Hàm THUẦN, không đụng DB/Discord để test trực tiếp.
+"""event_pets.py — pet của sự kiện đang diễn ra (hiện: sự kiện tháng 12/2026). Hàm THUẦN, không đụng DB/Discord để test trực tiếp.
 
 Mỗi tháng OwO ra sự kiện mới: sửa EVENT_TITLE / EVENT_END_EPOCH / EVENT_PETS bên dưới (tên pet lấy từ FAQ sự kiện).
 Bot nhận ra pet qua TÊN emoji trong dòng `You found:` của owo hunt và trong bảng owo zoo; so khớp không phân biệt hoa thường,
-bỏ dấu gạch dưới, và chấp nhận cả dạng rút gọn (vd `pumpkinpie`) phòng khi emoji không mang tiền tố sự kiện.
+bỏ dấu gạch dưới, và chấp nhận cả dạng rút gọn (vd `christmasfox`) phòng khi emoji không mang tiền tố sự kiện.
 """
 import re
 from datetime import datetime, timezone
 
-EVENT_TITLE = "November"
-EVENT_END_EPOCH = 1795939140          # <t:1795939140:f> trong FAQ = 2026-11-29 07:59 UTC
+EVENT_TITLE = "December"
+EVENT_END_EPOCH = 1798184700          # <t:1798184700:f> trong FAQ = 2026-12-25 07:45 UTC
 EVENT_PETS = (
-    ("2026november_pumpkinpie", "Pumpkin Pie"),
-    ("2026november_autumnHsin", "Autumn Hsin"),
+    ("2026december_christmasfox", "Christmas Fox"),
+    ("2026december_charity", "Charity"),
+    ("2026december_mountainview", "Mountain View"),
 )
 
 

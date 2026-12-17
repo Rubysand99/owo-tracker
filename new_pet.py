@@ -41,7 +41,7 @@ def dm_text(entries, markup, dex_queued):
     """Nội dung DM. markup(entry) -> chuỗi emoji hiển thị; dex_queued: có xếp lệnh owo dex cho app không."""
     lines = []
     for e in entries:
-        tag = " 🍂 **PET SỰ KIỆN!**" if event_pets.match_event_pet(e["name"]) else ""
+        tag = " ❄️ **PET SỰ KIỆN!**" if event_pets.match_event_pet(e["name"]) else ""
         lines.append(f"{markup(e)} **{e['name']}**{tag}")
     head = "🆕 **Pet mới!**" if len(entries) == 1 else f"🆕 **{len(entries)} pet mới!**"
     text = head + "\n" + "\n".join(lines)
@@ -56,7 +56,7 @@ def channel_text(entries, markup, mention=""):
     """Tin đăng trong kênh khi Hub TẮT (app không tự gõ được): kèm sẵn lệnh `owo dex <tên>` để người dùng tự gõ."""
     lines = []
     for e in entries:
-        tag = " 🍂 **PET SỰ KIỆN!**" if event_pets.match_event_pet(e["name"]) else ""
+        tag = " ❄️ **PET SỰ KIỆN!**" if event_pets.match_event_pet(e["name"]) else ""
         lines.append(f"{markup(e)} **{e['name']}**{tag}")
     head = "🆕 **Pet mới!**" if len(entries) == 1 else f"🆕 **{len(entries)} pet mới!**"
     cmds = ", ".join(f"`{dex_command(e['name'])}`" for e in entries if dex_command(e["name"]))
